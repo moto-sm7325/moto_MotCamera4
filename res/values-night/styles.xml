@@ -14,7 +14,7 @@
     <style name="Theme.AppCompat.DayNight.NoActionBar" parent="@style/Theme.AppCompat.NoActionBar" />
     <style name="Theme.CollapsingToolbar.Settings" parent="@style/Theme.MaterialComponents.DayNight">
         <item name="colorAccent">@android:color/system_surface_container_low_light</item>
-        <item name="colorPrimary">@android:color/hint_foreground_material_light</item>
+        <item name="colorPrimary">@*android:color/hint_foreground_material_light</item>
         <item name="elevationOverlayColor">?colorPrimary</item>
         <item name="elevationOverlayEnabled">true</item>
     </style>
