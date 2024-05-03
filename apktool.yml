@@ -4,8 +4,8 @@ usesFramework:
   ids:
   - 1
 sdkInfo:
-  minSdkVersion: 31
-  targetSdkVersion: 31
+  minSdkVersion: 30
+  targetSdkVersion: 30
 versionInfo:
   versionCode: 90003078
   versionName: 9.0.30.78
