@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="talkback_video_timer_hour">
+        <item quantity="one">%d ᏑᏟᎶᏛ</item>
+        <item quantity="other">%d ᎢᏧᏟᎶᏛ</item>
+    </plurals>
+    <plurals name="talkback_video_timer_minute">
+        <item quantity="one">%dᎢᏯᏔᏬᏍᏔᏅ</item>
+        <item quantity="other">%d ᎢᏗᏔᏬᏍᏔᏅᎯ</item>
+    </plurals>
+    <plurals name="talkback_video_timer_seconds">
+        <item quantity="one">%d ᎠᏓᎾᏩᏍᎬ</item>
+        <item quantity="other">%d ᏓᏓᎾᏩᏍᎬ</item>
+    </plurals>
+</resources>

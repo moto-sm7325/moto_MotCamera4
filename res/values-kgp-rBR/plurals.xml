@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="talkback_video_timer_hour">
+        <item quantity="one">%d óra</item>
+        <item quantity="other">%d óra</item>
+    </plurals>
+    <plurals name="talkback_video_timer_minute">
+        <item quantity="one">%d mĩnũto</item>
+        <item quantity="other">Mĩnũto tỹ %d ke</item>
+    </plurals>
+    <plurals name="talkback_video_timer_seconds">
+        <item quantity="one">%d segũno</item>
+        <item quantity="other">%d segũno ag</item>
+    </plurals>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list android:color="@color/surface_light">
+            <item android:left="0.0dp" android:top="6.0dp" android:right="0.0dp" android:bottom="6.0dp">
+                <shape>
+                    <solid android:color="@color/doc_btn_pressed_color" />
+                    <corners android:radius="18.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_pressed="false">
+        <layer-list android:color="@color/surface_light">
+            <item android:left="0.0dp" android:top="6.0dp" android:right="0.0dp" android:bottom="6.0dp">
+                <shape>
+                    <solid android:color="@android:color/transparent" />
+                    <corners android:radius="18.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list android:color="@color/surface_light">
+            <item android:left="0.0dp" android:top="6.0dp" android:right="0.0dp" android:bottom="6.0dp">
+                <shape>
+                    <solid android:color="@android:color/transparent" />
+                    <corners android:radius="18.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>
